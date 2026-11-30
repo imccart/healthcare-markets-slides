@@ -917,13 +917,14 @@
     "plan": [
       {
         "min": 0,
-        "label": "Check-in",
+        "label": "Check-in and midterm review (exams collected at 2:45)",
         "action": "checkin"
       },
       {
-        "min": 5,
+        "min": 15,
         "label": "Lecture: Why new drugs cost so much",
-        "action": "slides"
+        "action": "slides",
+        "url": "https://imccart.github.io/healthcare-markets-slides/04-pharma/pharma-02.html"
       },
       {
         "min": 35,
