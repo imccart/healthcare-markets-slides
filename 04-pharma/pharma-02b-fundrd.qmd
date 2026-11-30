@@ -1,0 +1,35 @@
+---
+title: "Why new drugs cost so much"
+---
+
+# What a patent buys
+
+- A new drug is patented, and for the life of the patent no one else may sell it.
+- A patent lasts about 20 years, but the clock starts before approval, so a drug usually has 10 to 15 years on the market before generics can enter.
+- Over those years the manufacturer is the only seller and sets the price a monopolist would.
+- Lipitor earned over $130 billion in its lifetime, Humira over $100 billion, Advair over $90 billion.
+
+
+# Why the price is high when patients are insured
+
+- A patient with coinsurance pays a share of the price. A price increase costs the patient only part of it, so demand falls less than it would without insurance, and the monopoly price is higher.
+- A patient with a copay pays a fixed amount whatever the price, so the price the insurer pays is not disciplined by patients at all.
+- Insurers respond with tiered formularies, and they use coinsurance more for specialty drugs, where there is no close substitute.
+
+
+# Paying for the research
+
+- Developing a drug costs a lot up front, the trials take years, and the drug may never be approved. Drug companies spent about $83 billion on R&D in 2019.
+- The patent payoff comes only if the drug works.
+- A project is worth funding when the chance of success times the payoff exceeds the cost.
+
+
+# What you do
+
+- You run a drug company. Each round lists three projects, each with an R&D cost, a chance of success, and a payoff if the drug works.
+- Fund the projects worth developing. Your balance adds the expected profit of what you fund, and each result also shows the social value of your choices.
+- Between rounds the policy changes to a standard, shorter, or longer patent, an R&D subsidy, or a prize for a preventive.
+- There are six rounds, and your goal is to finish with the most money.
+
+
+# Simulation 4A {.today-cue data-cue="Launch 4A: Funding Drug R&D"}
