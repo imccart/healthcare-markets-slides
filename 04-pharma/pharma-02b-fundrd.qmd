@@ -22,13 +22,21 @@ title: "Why new drugs cost so much"
 - Developing a drug costs a lot up front, the trials take years, and the drug may never be approved. Drug companies spent about $83 billion on R&D in 2019.
 - The patent payoff comes only if the drug works.
 - A project is worth funding when the chance of success times the payoff exceeds the cost.
+- What a drug earns its maker is not the same as what it is worth to patients. A preventive is worth the most to society, but only people at high risk will pay much for it, so it earns less than a treatment for the same disease.
+
+
+# Three ways to change what gets researched
+
+- Patent length. A longer patent means more years of monopoly pricing, so every project pays more and more projects clear the bar. A shorter patent does the reverse. The cost is more years of high prices for today's patients.
+- Push. The government pays part of the research cost up front, through grants or tax credits, whether or not the drug works. Every project gets cheaper, including the ones with little value.
+- Pull. The government pays only for a result. The 1714 Longitude Prize paid for a method of finding longitude at sea and set off decades of clockmaking research. A prize or a commitment to buy a vaccine at a set price works the same way, and it can be aimed at what the market would not fund on its own.
 
 
 # What you do
 
 - You run a drug company. Each round lists three projects, each with an R&D cost, a chance of success, and a payoff if the drug works.
 - Fund the projects worth developing. Your balance adds the expected profit of what you fund, and each result also shows the social value of your choices.
-- Between rounds the policy changes to a standard, shorter, or longer patent, an R&D subsidy, or a prize for a preventive.
+- Between rounds the policy changes, to a shorter or longer patent, a push subsidy, or a pull prize for the preventive, and the costs and payoffs on your screen change with it.
 - There are six rounds, and your goal is to finish with the most money.
 
 
