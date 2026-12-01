@@ -947,7 +947,7 @@
     "date": "2026-12-03",
     "class": 27,
     "topic": "Generics and the patent cliff",
-    "kind": "panel+quiz",
+    "kind": "quiz",
     "plan": [
       {
         "min": 0,
@@ -961,27 +961,18 @@
         "id": "q6"
       },
       {
-        "min": 18,
-        "label": "Panel: main questions",
-        "action": "panel-questions",
-        "id": 8
-      },
-      {
-        "min": 40,
-        "label": "Panel: audience questions",
-        "action": "panel-audience",
-        "id": 8
-      },
-      {
-        "min": 65,
-        "label": "Wrap-up",
+        "min": 20,
+        "label": "Lecture: Generics and the patent cliff",
         "action": "slides",
         "url": "https://imccart.github.io/healthcare-markets-slides/04-pharma/pharma-03.html"
+      },
+      {
+        "min": 70,
+        "label": "Wrap-up"
       }
     ],
     "baseline": [
       "Check-in",
-      "Panel discussion",
       "Quiz"
     ],
     "notes": []

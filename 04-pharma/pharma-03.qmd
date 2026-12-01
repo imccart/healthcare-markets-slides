@@ -2,157 +2,145 @@
 title: "Generic Drugs"
 ---
 
-```{r}
-#| include: false
-if (!require("pacman")) install.packages("pacman")
-pacman::p_load(tidyverse, ggplot2, lubridate, gapminder, scales)
-```
-
-# Generic Drug Entry
+# The Patent Cliff
 
 ---
 
-## Application and Entry
+## When the window closes
 
-- Hatch-Waxman Act of 1984: generic drugs can be approved by FDA if they are bioequivalent to a brand-name drug
-- Drug manufacturer submits Abbreviated New Drug Application (ANDA) to FDA, possibly before patent expiration
-  - Must show bioequivalence and appropriate manufacturing practices
-- Tentative approval after ANDA review, full approval after patent expiration
+![](../figures/pharma-generics.png){style="background: #FFFFFF;" fig-align="center" width="62%"}
 
----
-
-## Effects of Generic Entry
-
-- Significant reduction in prices, over 70% reduction from brand-name price after a few years
-- Generic drug market *can* act as a competitive market, particularly among generic suppliers
-- But there are some exceptions...
+- Generic entry ends the exclusivity period from Tuesday
+- Prices fall 70 to 90% below the brand within a few years, and the brand's volume collapses
+- The window paid for the research, and entry delivers the savings
 
 ---
 
-## Exception 1: Paragraph IV certification
-  
-- Generic manufacturer can challenge patent validity
-- If successful, 180-day exclusivity period
-- If unsuccessful, 30-month stay on FDA approval
+## How entry works
+
+- The Hatch-Waxman Act (1984) lets a generic be approved on bioequivalence to the brand-name drug, with no new clinical trials
+- The manufacturer files an Abbreviated New Drug Application (ANDA), possibly before the patent expires, showing bioequivalence and appropriate manufacturing practices
+- Tentative approval after review, full approval when the patent expires
+- Under Paragraph IV, a generic maker can challenge the patent's validity. A successful challenge earns 180 days of generic exclusivity. An unsuccessful one brings a 30-month stay on approval
 
 ---
 
-## Exception 2: Branded Generics
-  
-- Brand-name manufacturer can produce generic version of drug
-- Relies on brand-name reputation
-- Prices somewhere between original brand-name price and generic price
+## The generic paradox
+
+![](../figures/pharma-generics2.png){style="background: #FFFFFF;" fig-align="center" width="36%"}
+
+Suppose a patent expires for a popular small-molecule drug. Generics enter and the brand's volume collapses. What should the original producer do with the brand's price?
 
 ---
 
-## Exception 3: Biologics
+## The generic paradox
 
-- Biologics are drugs made from living organisms
-  - More complex than traditional drugs
-  - More difficult to replicate
-  - Longer regulatory data exclusivity after coming to market (12 years versus 5 years)
-- ACA created a pathway for biosimilar approval
-  - Similar to generic approval, but not identical
-  - FDA must determine biosimilar is "interchangeable" with original biologic
-
----
-
-## Other barriers to sufficient competition
-
-- Upstream generic drug manufacturers eventually face an approximately competitive market, but...
-- Distribution of generic drugs remains subject to market power of pharmacy benefit managers (PBMs)
-  - Incentives to favor higher-priced drugs (to extract higher rebates, which is a big revenue source)
-  - PBM market dominated by just a few firms (Express Scripts, CVS Caremark, and OptumRx)
-- Sale of final drugs also subject to retail pharmacy market power 
-  - Also dominated by a few large chains (CVS, Walgreens, Walmart, Rite Aid)
+- The patients who stay with the brand are the least price-sensitive, whether because they are allergic to an ingredient of the generic, need a specific form, or are insured and not paying the price themselves
+- Demand for the brand is smaller but less elastic, so the monopoly price on what remains rises
+- The demand-with-insurance picture from last week, applied to the customers who remain
 
 
-# A Quantity Conundrum
+# When Entry Does Not Deliver
 
 ---
 
-## Generic Entry
+## Biologics
 
-![](../figures/pharma-generics.png){style="background: #FFFFFF;" width=10in}
-
-
----
-
-## Generic Entry
-
-![](../figures/pharma-generics2.png){style="background: #FFFFFF;" width=10in}
-
-
-# Avoiding Competition
+- Drugs made from living organisms, more complex to make and harder to copy
+- 12 years of regulatory exclusivity after approval, against 5 for ordinary drugs
+- The ACA created an approval pathway for biosimilars, similar but not identical, and the FDA must find a biosimilar interchangeable before a pharmacy can substitute it
+- Humira's main U.S. patent expired in 2016, and biosimilars did not reach the U.S. market until 2023
 
 ---
 
-## The Case of Allergan
+## Branded generics
 
-- Drug: Restasis
-- Treatment: Dry Eyes
-- Many patents filed over time, and validity of those patents challenged in court
-- Allergan sold its drug to the Saint Regis Mohawk Tribe
-  - Licensed drug back to Allergan
-  - Difficult to sue Native American tribes
-  - Didn't work, but demonstrates uniqueness of pharma, "life-cycle management", and why people dislike pharma so much!
+- The brand-name manufacturer sells its own generic version
+- Priced between the original brand price and the generic price, on the strength of the brand's reputation
 
 ---
 
-## The Generic Paradox
+## Markets too small to enter
 
-Suppose a patent expires for a popular, small-molecule drug. Generic producers enter the market, and the volume of sales for the branded producer plummets. All else equal, what should the original producer do to the price of the branded drug?
-
----
-
-## The Generic Paradox
-
-Suppose a patent expires for a popular, small-molecule drug. Generic producers enter the market, and the volume of sales for the branded producer plummets. All else equal, what should the original producer do to the price of the branded drug?
-
-- Work down the more elastic demand curve?
-- Exploit remaining "loyal" consumers?
-  - perhaps allergic to some element of the generic drug, or require some specific administration
-  - moral hazard effect from insurance
-  - review monopoly pricing with more inelastic demand
+- Daraprim is pyrimethamine, a 1953 drug for toxoplasmosis, with a small number of U.S. patients each year
+- No generic maker had entered, and the distribution was tightly controlled, so a would-be entrant could not get the samples needed for bioequivalence testing
+- Turing Pharmaceuticals bought the U.S. rights in 2015 and raised the price from $13.50 to $750 a tablet
+- A monopoly price with no patent behind it
 
 ---
 
-## Killer Acquisitions
+## Market power downstream
 
-- Circa 2010, Questcor's "Acthar Gel" is the only therapeutic adrenocorticotropic hormone (ACTH) product sold in the United States. ACTH is the standard of care for several rare, serious conditions, including infantile spasms. Questcor priced Acthar very aggressively
-- In other countries, doctors treat patients suffering from these same conditions with Synacthen, a synthetic ACTH drug. Although Acthar is a natural ACTH drug derived from the pituitary glands of pigs, Acthar and Synacthen have very similar biological activities and pharmacological effects.
-- Novartis marketed and sold Synacthen abroad. In 2011, Novartis decided to sell the rights to market Synacthen in the United States via an auction. Three companies submitted bids to Novartis.
+- Generic manufacturers eventually compete, but the drug still passes through PBMs and pharmacies
+- Three PBMs (Express Scripts, CVS Caremark, OptumRx) handle most prescriptions, and rebate revenue gives them a reason to favor higher-priced drugs
+- Retail pharmacy is also concentrated (CVS, Walgreens, Walmart, Rite Aid)
+- The savings from entry can stop at the PBM or the pharmacy rather than reach the patient
 
-What should Questcor do and how?
 
----
-
-## Killer Acquisitions
-
-- Questcor bid and won the auction, and never produced Synacthen
-- Bidding from a more advantageous position (maintaining monopoly power) versus competing to become a duopolist
-- More about Killer Acquisitions [here](https://microeconomicinsights.org/killer-acquisitions/)
+# Delaying the Cliff
 
 ---
 
-## Product Hopping (evergreening)
+## Product hopping
 
-- Actavis produced a medication called "Namenda" for Alzheimer's patients. Patients would swallow a pill twice a day. 
-- Patent was set to expire in July of 2015
-- Fall of 2014, Actavis stopped producing Namenda and sent letter to all prescribers.
-- Instead only produced Namenda XR, an extended release version that only requires a pill once a day.
+- Actavis made Namenda, an Alzheimer's drug taken as a pill twice a day
+- Its patent was set to expire in July 2015
+- In the fall of 2014, Actavis stopped producing Namenda, wrote to every prescriber, and sold only Namenda XR, an extended-release version taken once a day
 
 Why did Actavis stop producing Namenda?
 
+---
+
+## Product hopping
+
+- Namenda XR was covered by patents running into the mid-2020s, so moving patients to it before the generics arrived kept the brand's volume out of their reach
+- This is product hopping, or evergreening
+- It is bad because it keeps prices high and good because the new product is sometimes an improvement
+- In this case the courts stopped Actavis
 
 ---
 
-## Product Hopping (evergreening)
+## Killer acquisitions
 
-Perhaps some dates might be helpful...Namenda was about to lose its patent in July of 2015. Namenda XR was covered by patents that weren't going to expire until the mid-2020s.
+- Around 2010, Questcor's Acthar Gel was the only therapeutic ACTH product sold in the U.S., the standard of care for several rare, serious conditions, including infantile spasms, and Questcor priced it aggressively
+- Abroad, physicians treat the same conditions with Synacthen, a synthetic ACTH with very similar biological activity
+- In 2011 Novartis auctioned the U.S. rights to Synacthen, and three companies bid
 
-- This is called "product hopping" or evergreening
-- Is this "good" or "bad"?
-  - Bad: keeps prices high
-  - Good: the new products are sometimes valuable
-- In this case, courts actually stopped Actavis from doing this
+What should Questcor do, and how?
+
+---
+
+## Killer acquisitions
+
+- Questcor bid, won, and never produced Synacthen
+- It paid to stay a monopolist rather than compete as one of two sellers
+- More on killer acquisitions [here](https://microeconomicinsights.org/killer-acquisitions/)
+
+---
+
+## Secondary patents and pay-for-delay
+
+- Allergan filed patent after patent on Restasis, a dry-eye drug, and each was challenged in court. In 2017 it sold the patents to the Saint Regis Mohawk Tribe and licensed them back, counting on the tribe's immunity from suit. It did not work
+- In pay-for-delay, the brand pays the generic maker that challenged its patent to stay out of the market until an agreed date
+- Each tactic extends the window beyond what the original patent granted
+
+
+# Policy
+
+---
+
+## Policy on the generic side
+
+- Faster generic and biosimilar approval, and interchangeability for biosimilars
+- Limits on secondary patents for minor changes
+- Enforcement against pay-for-delay settlements
+- State product-selection laws, which let pharmacists substitute a generic unless the prescriber objects
+- Negotiation and formulary exclusion by Medicare and Medicaid
+
+---
+
+## One drug, two markets
+
+- The exclusivity window pays for the research, and entry delivers the savings
+- Policy on the brand side sets how long the window lasts and what it is worth. Policy on the generic side sets how fast and how fully the savings arrive
+- Where to set each is the drug-pricing question
