@@ -178,6 +178,15 @@ Source: Kesselheim, Avorn, and Sarpatwari (2016), *JAMA*
 
 ---
 
+## Demand with insurance
+
+![](../figures/demand-coinsurance.png){fig-align="center" width="58%"}
+
+- With coinsurance the patient pays a share of the price, so the demand the seller faces pivots up and a seller with market power raises its markup. With a fixed copay the patient's demand does not respond to the seller's price at all
+- The effect scales with market power, so it is largest under a patent, and it holds for a generic too whenever few firms have entered
+
+---
+
 ## Brand-name drugs
 
 - Under patent, one seller or a few sellers of imperfect substitutes, for roughly 10 to 15 years on the market
