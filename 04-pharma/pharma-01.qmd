@@ -159,3 +159,36 @@ Source: [GAO Report on DTC Pharma Advertising](https://www.gao.gov/assets/gao-21
    - Product differentiation
 2. Regulation and price controls
 3. Physician agency (already covered)
+
+# Drug Prices
+
+---
+
+## Prices are high
+
+![](../figures/pharma-spending-tab1.png){fig-align="center" width="52%"}
+
+- At estimated net prices, the U.S. pays two to five times what Canada, France, and Germany pay for most of these drugs
+- One reason is demand that is insensitive to price, since the patient is insured, the physician chooses the drug, and a PBM decides what is covered
+- The other reasons differ for drugs under patent and drugs off patent
+
+::: {.aside}
+Source: Kesselheim, Avorn, and Sarpatwari (2016), *JAMA*
+:::
+
+---
+
+## Brand-name drugs
+
+- Under patent, one seller or a few sellers of imperfect substitutes, for roughly 10 to 15 years on the market
+- Price is set above marginal cost, and the markup depends on how price-sensitive demand is
+- Focus of class on 12/1
+
+---
+
+## Generic drugs
+
+- Once the patent expires, any manufacturer with FDA approval can sell the same molecule
+- With enough entrants, prices fall 70 to 90% below the brand within a few years (Frank and Salkever 1997)
+- Entry is not automatic, and when it fails the price stays high: Daraprim (pyrimethamine, a 1953 drug for toxoplasmosis, off patent for decades) went from $13.50 to $750 a tablet in 2015 after Turing Pharmaceuticals bought the U.S. rights
+- Focus of class on 12/3
