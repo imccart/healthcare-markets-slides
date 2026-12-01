@@ -990,7 +990,12 @@
       },
       {
         "min": 5,
-        "label": "Reverse panel"
+        "label": "Draw the panel",
+        "action": "panel-draw"
+      },
+      {
+        "min": 10,
+        "label": "Reverse panel: the panelists put their questions to the class"
       },
       {
         "min": 70,
