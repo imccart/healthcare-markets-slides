@@ -956,15 +956,15 @@
       },
       {
         "min": 5,
-        "label": "Quiz (15 min)",
-        "action": "quiz",
-        "id": "q6"
-      },
-      {
-        "min": 20,
         "label": "Lecture: Generics and the patent cliff",
         "action": "slides",
         "url": "https://imccart.github.io/healthcare-markets-slides/04-pharma/pharma-03.html"
+      },
+      {
+        "min": 55,
+        "label": "Quiz (15 min)",
+        "action": "quiz",
+        "id": "q6"
       },
       {
         "min": 70,
