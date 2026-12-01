@@ -69,7 +69,7 @@ title: "Brand Name Drugs"
 
 ## The trade-off
 
-![](../figures/mei_cost_of_capital.png){fig-align="center" width="58%"}
+![](../figures/mei-price-cut.png){fig-align="center" width="62%"}
 
 - Firms fund every project whose expected return exceeds the cost of capital. Lower prices shift the return schedule down, and R&D falls from R&D* to R&D′
 
