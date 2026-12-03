@@ -6,13 +6,13 @@ title: "Generic Drugs"
 
 ---
 
-## When the window closes
+## When exclusivity ends
 
 ![](../figures/pharma-generics.png){style="background: #FFFFFF;" fig-align="center" width="62%"}
 
 - Generic entry ends the market exclusivity period
-- Prices fall 70 to 90% below the brand within a few years, and the brand's volume collapses
-- The window paid for the research, and entry delivers the savings
+- Within a few years, generic prices are 70 to 90% below the brand-name price, and the brand-name drug loses most of its sales
+- The exclusivity period rewards the research, and generic entry brings the price down
 
 ---
 
@@ -36,11 +36,11 @@ Suppose a patent expires for a popular small-molecule drug. Generics enter and t
 ## The generic paradox
 
 - The patients who stay with the brand are the least price-sensitive, whether because they are allergic to an ingredient of the generic, need a specific form, or are insured and not paying the price themselves
-- Demand for the brand is smaller but less elastic, so the monopoly price on what remains rises
-- The demand-with-insurance picture from last week, applied to the customers who remain
+- Demand for the brand is smaller but less elastic, so the monopoly price for the remaining customers rises
+- The same logic as demand with insurance, applied to the patients who stay with the brand
 
 
-# When Entry Does Not Deliver
+# When Entry Does Not Lower Prices
 
 ---
 
@@ -65,7 +65,7 @@ Suppose a patent expires for a popular small-molecule drug. Generics enter and t
 - Daraprim is pyrimethamine, a 1953 drug for toxoplasmosis, with a small number of U.S. patients each year
 - No generic maker had entered, and the distribution was tightly controlled, so a would-be entrant could not get the samples needed for bioequivalence testing
 - Turing Pharmaceuticals bought the U.S. rights in 2015 and raised the price from $13.50 to $750 a tablet
-- A monopoly price with no patent behind it
+- Turing charged a monopoly price with no patent behind it
 
 ---
 
@@ -74,7 +74,7 @@ Suppose a patent expires for a popular small-molecule drug. Generics enter and t
 - Generic manufacturers eventually compete, but the drug still passes through PBMs and pharmacies
 - Three PBMs (Express Scripts, CVS Caremark, OptumRx) handle most prescriptions, and rebate revenue gives them a reason to favor higher-priced drugs
 - Retail pharmacy is also concentrated (CVS, Walgreens, Walmart, Rite Aid)
-- The savings from entry can stop at the PBM or the pharmacy rather than reach the patient
+- The savings from generic entry may go to the PBM or the pharmacy instead of the patient
 
 
 # Delaying the Cliff
@@ -93,16 +93,16 @@ Why did Actavis stop producing Namenda?
 
 ## Product hopping
 
-- Namenda XR was covered by patents running into the mid-2020s, so moving patients to it before the generics arrived kept the brand's volume out of their reach
+- Namenda XR was covered by patents running into the mid-2020s, so moving patients to it before the generics arrived kept their prescriptions with the brand
 - This is product hopping, or evergreening
-- It is bad because it keeps prices high and good because the new product is sometimes an improvement
+- It keeps prices high, though the new product is sometimes a real improvement
 - In this case the courts stopped Actavis
 
 ---
 
 ## Killer acquisitions
 
-- Around 2010, Questcor's Acthar Gel was the only therapeutic ACTH product sold in the U.S., the standard of care for several rare, serious conditions, including infantile spasms, and Questcor priced it aggressively
+- Around 2010, Questcor's Acthar Gel was the only therapeutic ACTH product sold in the U.S., the standard of care for several rare, serious conditions, including infantile spasms, and Questcor charged a high price for it
 - Abroad, physicians treat the same conditions with Synacthen, a synthetic ACTH with very similar biological activity
 - In 2011 Novartis auctioned the U.S. rights to Synacthen, and three companies bid
 
@@ -113,16 +113,16 @@ What should Questcor do, and how?
 ## Killer acquisitions
 
 - Questcor bid, won, and never produced Synacthen
-- It paid to stay a monopolist rather than compete as one of two sellers
+- Questcor paid for the rights so that it would remain the only seller
 - More on killer acquisitions [here](https://microeconomicinsights.org/killer-acquisitions/)
 
 ---
 
 ## Secondary patents and pay-for-delay
 
-- Allergan filed patent after patent on Restasis, a dry-eye drug, and each was challenged in court. In 2017 it sold the patents to the Saint Regis Mohawk Tribe and licensed them back, counting on the tribe's immunity from suit. It did not work
+- Allergan filed patent after patent on Restasis, a dry-eye drug, and each was challenged in court. In 2017 it sold the patents to the Saint Regis Mohawk Tribe and licensed them back, counting on the tribe's immunity from suit, which the courts did not accept
 - In pay-for-delay, the brand pays the generic maker that challenged its patent to stay out of the market until an agreed date
-- Each tactic extends the window beyond what the original patent granted
+- Each tactic extends exclusivity beyond the term of the original patent
 
 
 # Policy
@@ -141,6 +141,6 @@ What should Questcor do, and how?
 
 ## One drug, two markets
 
-- The exclusivity window pays for the research, and entry delivers the savings
-- Policy on the brand side sets how long the window lasts and what it is worth. Policy on the generic side sets how fast and how fully the savings arrive
-- Where to set each is the drug-pricing question
+- The exclusivity period rewards the research, and generic entry brings the price down
+- Policy on the brand side determines the length and value of the exclusivity period, and policy on the generic side determines how quickly prices fall once it ends
+- The drug-pricing debate is about where to set each of these
