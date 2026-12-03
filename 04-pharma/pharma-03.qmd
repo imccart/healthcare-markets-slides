@@ -85,11 +85,12 @@ Suppose a patent expires for a popular small-molecule drug. Generics enter and t
 
 ---
 
-## The four cases
+## Summary
 
 - With biologics and in small markets, no generic enters, because the drug is hard to copy or the market is too small to be worth entering
 - With branded generics, the brand-name manufacturer sells a generic itself and keeps part of the market at a higher price
 - With market power downstream, generics enter and their prices fall, but the PBM or the pharmacy keeps the savings
+- These are features of the drug, the market, or the supply chain. The next section is about what the brand-name manufacturer does on purpose to keep generics out
 
 
 # Delaying the Cliff
@@ -149,10 +150,10 @@ What should Questcor do, and how?
 
 ---
 
-## The three tactics
+## Summary
 
 - Product hopping and secondary patents work through the patent system. Killer acquisitions and pay-for-delay work by removing the competitor
-- In every case the brand keeps its price after the original patent has expired
+- In every case the brand-name manufacturer acts to keep its price after the original patent has expired
 - The next section covers the policy responses
 
 
