@@ -12,7 +12,7 @@ title: "Generic Drugs"
 
 - Generic entry ends the market exclusivity period
 - Within a few years, generic prices are 70 to 90% below the brand-name price, and the brand-name drug loses most of its sales
-- The exclusivity period rewards the research, and generic entry brings the price down
+- The price decline comes from the generic entrants. The brand-name price itself does not fall
 
 ---
 
@@ -141,6 +141,6 @@ What should Questcor do, and how?
 
 ## One drug, two markets
 
-- The exclusivity period rewards the research, and generic entry brings the price down
+- Exclusivity gives the manufacturer the incentive to do the research, and generic entry after exclusivity lowers the price
 - Policy on the brand side determines the length and value of the exclusivity period, and policy on the generic side determines how quickly prices fall once it ends
 - The drug-pricing debate is about where to set each of these
