@@ -170,6 +170,15 @@ What should Questcor do, and how?
 
 ---
 
+## Policy on the supply chain
+
+- The Consolidated Appropriations Act, 2026, signed in February 2026, included a package of PBM reforms
+- For employer plans, PBMs must pass 100% of manufacturer rebates and discounts through to the plan, remit them each quarter, and report drug utilization and spending to the plan sponsor
+- In Medicare Part D, starting in 2028, PBM compensation can no longer depend on a drug's list price or rebate and is limited to flat service fees
+- The CMS and Department of Labor rules that implement these provisions are still proposed, and bills separating PBM and pharmacy ownership have been introduced but not passed
+
+---
+
 ## Policy on both sides
 
 - Policy on the brand side determines the length and value of the exclusivity period, and policy on the generic side determines how quickly prices fall once it ends
