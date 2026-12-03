@@ -10,7 +10,7 @@ title: "Generic Drugs"
 
 ![](../figures/pharma-generics.png){style="background: #FFFFFF;" fig-align="center" width="62%"}
 
-- Generic entry ends the exclusivity period from Tuesday
+- Generic entry ends the market exclusivity period
 - Prices fall 70 to 90% below the brand within a few years, and the brand's volume collapses
 - The window paid for the research, and entry delivers the savings
 
