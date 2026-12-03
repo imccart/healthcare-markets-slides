@@ -141,6 +141,5 @@ What should Questcor do, and how?
 
 ## One drug, two markets
 
-- Exclusivity gives the manufacturer the incentive to do the research, and generic entry after exclusivity lowers the price
 - Policy on the brand side determines the length and value of the exclusivity period, and policy on the generic side determines how quickly prices fall once it ends
 - The drug-pricing debate is about where to set each of these
