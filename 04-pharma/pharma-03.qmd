@@ -42,6 +42,15 @@ Suppose a patent expires for a popular small-molecule drug. Generics enter and t
 
 ---
 
+## Four reasons entry may not lower prices
+
+- Biologics, where the generic version is harder to make and to substitute
+- Branded generics, where the brand-name manufacturer sells the generic itself
+- Markets too small to attract a generic entrant
+- Market power downstream, where PBMs and pharmacies keep the savings
+
+---
+
 ## Biologics
 
 - Biologics are drugs made from living organisms, which are more complex to make and harder to copy
@@ -74,8 +83,24 @@ Suppose a patent expires for a popular small-molecule drug. Generics enter and t
 - Retail pharmacy is also concentrated (CVS, Walgreens, Walmart, Rite Aid)
 - The savings from generic entry may go to the PBM or the pharmacy instead of the patient
 
+---
+
+## The four cases
+
+- With biologics and in small markets, no generic enters, because the drug is hard to copy or the market is too small to be worth entering
+- With branded generics, the brand-name manufacturer sells a generic itself and keeps part of the market at a higher price
+- With market power downstream, generics enter and their prices fall, but the PBM or the pharmacy keeps the savings
+
 
 # Delaying the Cliff
+
+---
+
+## Three ways to delay entry
+
+- Product hopping, where the manufacturer moves patients to a newer version of the drug with a later patent
+- Killer acquisitions, where the manufacturer buys a potential competitor and does not produce it
+- Secondary patents and pay-for-delay, where the manufacturer adds patents to the original drug or pays a generic maker to stay out of the market
 
 ---
 
@@ -121,6 +146,14 @@ What should Questcor do, and how?
 - Allergan filed a series of patents on Restasis, a dry-eye drug, and each was challenged in court. In 2017 it sold the patents to the Saint Regis Mohawk Tribe and licensed them back, counting on the tribe's immunity from suit, which the courts did not accept
 - In pay-for-delay, the brand pays the generic maker that challenged its patent to stay out of the market until an agreed date
 - Each tactic extends exclusivity beyond the term of the original patent
+
+---
+
+## The three tactics
+
+- Product hopping and secondary patents work through the patent system. Killer acquisitions and pay-for-delay work by removing the competitor
+- In every case the brand keeps its price after the original patent has expired
+- The next section covers the policy responses
 
 
 # Policy
