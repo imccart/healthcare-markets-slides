@@ -1,0 +1,79 @@
+---
+title: "The Affordability Crisis"
+---
+
+# A Piece From Last Week
+
+---
+
+## The piece
+
+- Aaron Carroll, "Health Care Is the Affordability Crisis," a guest essay in the New York Times on November 30, 2026
+- Carroll is a pediatrician and the president of AcademyHealth
+- His argument is that affordability is the issue voters care most about, and that there is no way to address it without addressing what health care costs
+- [The essay](https://www.nytimes.com/2026/11/30/opinion/health-care-affordability-crisis.html)
+
+---
+
+## What a family of four pays
+
+- The essay adds up everything a family of four on an employer PPO pays for health care, including the parts that never appear on a bill
+- The visible part is the family's share of the premium plus deductibles, copays, and coinsurance
+- The hidden part is the employer's share of the premium and the family's federal and state taxes that fund Medicare, Medicaid, and CHIP
+- In 2010 the total was about $25,000. In 2026 it is nearly $55,000, in nominal dollars
+- The visible part more than doubled, and so did the hidden part
+
+Sources in the essay include the Milliman Medical Index, the Congressional Budget Office, the National Association of State Budget Officers, and the Census.
+
+---
+
+## Where it shows up for families
+
+- Wages. The employer's premium contribution is money that could have been salary. After inflation, the average family premium has more than doubled since 1999, while median household income has grown by less than 20 percent
+- Cost sharing. Almost 40 percent of workers with employer coverage have a deductible of at least $2,000, and 43 percent of working-age adults with employer coverage avoided care this year because of the cost
+- Coverage. The uninsured rate fell from about 16 percent in 2010 to 7.9 percent in 2025, and the CBO now projects about 37 million uninsured in a decade after the Medicaid cuts and the end of the enhanced ACA subsidies
+
+---
+
+## Where it shows up for governments
+
+- States. Medicaid is one-fifth of what states spend from their own revenue, more than twice what they spend on higher education. In 1990 higher education was the larger of the two
+- The federal budget. The major health programs cost $1.9 trillion this year and are projected to cost more than $3 trillion in a decade
+- The CBO projects that by 2042 health care, Social Security, and interest on the debt together will cost more than everything the federal government collects
+
+---
+
+## His diagnosis
+
+- Spending is high in the United States because prices are high rather than because more care is used, and the fastest-growing part is hospital care, especially outpatient care
+- Most reforms so far have moved the bill rather than lowered it. Higher deductibles moved it to patients, Medicaid cuts moved it to states, hospitals, and the newly uninsured, and the surprise-billing ban moved it to insurers
+- Hospital price transparency and Medicare negotiation over a small set of drugs are the two reforms aimed at prices, and both are small
+- Coverage was the easier problem, since it only took more spending. Prices are the harder one
+
+---
+
+## The fight he says we keep avoiding
+
+- Medicare pays hospitals less than half of what commercial insurers pay
+- Expanding Medicare, or moving to Medicare for all, saves money only if hospitals and physicians are paid less, and that is the part no one campaigns on
+- Between 2003 and 2014, Congress blocked the scheduled cuts to Medicare physician payments 17 times
+- Medicare's own spending is projected to nearly double over the next decade, so the price problem follows whoever pays
+
+
+# Where the Course Meets the Piece
+
+---
+
+## What this course gives you to read it with
+
+- Insurance. Why we buy it, what it is worth, adverse selection when the healthy leave a market, and whether competition among insurers helps
+- Physicians. Whether your doctor works for you, how payment changes treatment, and why fee-for-service is so hard to leave
+- Hospitals. What a hospital price is, the two-price market, bargaining with insurers, and what mergers do to prices
+- Pharmaceuticals. The life of a drug, why new drugs cost so much, and what happens when the patent expires
+
+---
+
+## Your questions
+
+- Three panelists, two questions each
+- The panel asks, the class answers
