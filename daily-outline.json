@@ -995,7 +995,13 @@
       },
       {
         "min": 10,
-        "label": "Reverse panel: the panelists ask the questions and the class answers"
+        "label": "A piece from last week: the affordability crisis",
+        "action": "slides",
+        "url": "https://imccart.github.io/healthcare-markets-slides/05-finale/affordability.html"
+      },
+      {
+        "min": 25,
+        "label": "Reverse panel"
       },
       {
         "min": 70,
